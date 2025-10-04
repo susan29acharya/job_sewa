@@ -1,0 +1,126 @@
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\appsettings.json
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.staticwebassets.runtime.json
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.staticwebassets.endpoints.json
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.exe
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.deps.json
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.runtimeconfig.json
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.dll
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.pdb
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.AssemblyInfoInputs.cache
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.AssemblyInfo.cs
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.csproj.CoreCompileInputs.cache
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.RazorAssemblyInfo.cache
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.RazorAssemblyInfo.cs
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\scopedcss\bundle\job portals.styles.css
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\scopedcss\projectbundle\job portals.bundle.scp.css
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.job portals.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.job portals.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.build.job portals.props
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.job portals.props
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.job portals.props
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.dll
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\refint\job portals.dll
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.pdb
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.genruntimeconfig.cache
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\ref\job portals.dll
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.csproj.AssemblyReference.cache
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\susan\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job port.554DC98C.Up2Date
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\appsettings.json
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.staticwebassets.runtime.json
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.staticwebassets.endpoints.json
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.exe
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.deps.json
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.runtimeconfig.json
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.dll
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\job portals.pdb
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.csproj.AssemblyReference.cache
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.AssemblyInfoInputs.cache
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.AssemblyInfo.cs
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.csproj.CoreCompileInputs.cache
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.RazorAssemblyInfo.cache
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.RazorAssemblyInfo.cs
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\scopedcss\bundle\job portals.styles.css
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\scopedcss\projectbundle\job portals.bundle.scp.css
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.job portals.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.job portals.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.build.job portals.props
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.job portals.props
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.job portals.props
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job port.554DC98C.Up2Date
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.dll
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\refint\job portals.dll
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.pdb
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\job portals.genruntimeconfig.cache
+C:\Users\susan\OneDrive\Desktop\mvc projects\job portals\job portals\obj\Debug\net8.0\ref\job portals.dll
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\appsettings.json
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\job portals.staticwebassets.endpoints.json
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\job portals.staticwebassets.runtime.json
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\job portals.exe
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\job portals.deps.json
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\job portals.runtimeconfig.json
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\job portals.dll
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\job portals.pdb
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\job portals.csproj.AssemblyReference.cache
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\job portals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\job portals.AssemblyInfoInputs.cache
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\job portals.AssemblyInfo.cs
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\job portals.csproj.CoreCompileInputs.cache
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\job portals.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\job portals.RazorAssemblyInfo.cache
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\job portals.RazorAssemblyInfo.cs
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\scopedcss\bundle\job portals.styles.css
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\scopedcss\projectbundle\job portals.bundle.scp.css
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.job portals.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.job portals.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.build.job portals.props
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.job portals.props
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.job portals.props
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\job port.554DC98C.Up2Date
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\job portals.dll
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\refint\job portals.dll
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\job portals.pdb
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\job portals.genruntimeconfig.cache
+C:\Users\susan\OneDrive\Desktop\mvc_projects\job portals\job portals\obj\Debug\net8.0\ref\job portals.dll

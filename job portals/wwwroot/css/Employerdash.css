@@ -1,0 +1,107 @@
+﻿*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+.mainsection
+{
+    height:47vw;
+    width:98%;
+    margin-left:1%;
+    margin-top:1%;
+    border-radius:1vw;
+    padding:0.7vw;
+}
+.navsection {
+    height: 4vw;
+    width: 100%;
+    border: 1px solid blue;
+    border-radius: 1vw;
+    padding:5px;
+}
+.flexdiv{
+    display:flex;
+    justify-content:space-around;
+}
+.leftsection {
+    height: 40.2vw;
+    width: 60%;
+    border-radius: 1vw;
+    padding: 0.5vw;
+    margin-top: 1vw;
+}
+.leftsection h2 {
+    font-family: 'Sans Serif Collection';
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    font-size: 2.5vw;
+    margin-bottom: 1vw;
+    color: #0b5ed7
+}
+.leftsection button {
+    height: 3.5vw;
+}
+.formflex{
+    display:flex;
+    justify-content:space-around;
+}
+.formleft {
+    height: 32vw;
+    width: 49%;
+}
+.formleft input, .formleft select, .formright input {
+    height: 3.5vw;
+    background-color: #F2F3F4;
+    color: #626567;
+    border: none;
+}
+.formleft input::placeholder, .formright input::placeholder {
+    color: #626567;
+}
+.formleft option{
+    background-color:white;
+}
+.formright {
+    height: 32vw;
+    width: 50%;
+}
+.rightsection {
+    height: 38.5vw;
+    width: 38%;
+    border-radius: 1vw;
+    padding: 0.5vw;
+    margin-top: 2.5vw;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+}
+.rightsection h2 {
+    font-family: 'Sans Serif Collection';
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    font-size: 2.5vw;
+    margin-bottom: 1vw;
+    color: #0b5ed7;
+    border-bottom: 1px solid #8c9b9fff;
+    text-align: center;
+    padding-bottom: 2px;
+}
+#jobdtlss {
+    height: 33.2vw;
+    width: 100%;
+    border-bottom-left-radius:1vw;
+    border-bottom-right-radius:1vw;
+    overflow-y: auto;
+}
+.job-card {
+    height: auto;
+    width: 100%;
+    border-radius: 7px;
+    padding: 10px;
+    margin-bottom: 5%;
+    box-shadow: 1px 1px 2px grey;
+    background-color: #F2F3F4;
+}
+#EditModal,#DeleteModal {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+

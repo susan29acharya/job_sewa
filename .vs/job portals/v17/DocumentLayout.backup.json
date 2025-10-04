@@ -1,0 +1,298 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\models\\employer_job_post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\models\\employer_job_post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\services\\jobseeker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\services\\jobseeker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\services\\employer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\services\\employer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\services\\ijobseeker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\services\\ijobseeker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\views\\jobseeker\\jobseekerdash.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\views\\jobseeker\\jobseekerdash.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\wwwroot\\css\\employerdash.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\wwwroot\\css\\employerdash.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\views\\employer\\employerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\views\\employer\\employerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\wwwroot\\css\\jobseekerdash.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\wwwroot\\css\\jobseekerdash.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\controllers\\jobseekercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\controllers\\jobseekercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\controllers\\employercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\controllers\\employercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\services\\iemployer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\services\\iemployer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|c:\\users\\susan\\onedrive\\desktop\\mvc_projects\\job portals\\job portals\\wwwroot\\images\\job sewa.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{52FD66BE-7D9A-4145-90DA-225F4F062070}|job portals\\job portals.csproj|solutionrelative:job portals\\wwwroot\\images\\job sewa.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employer_Job_Post.cs",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Models\\Employer_Job_Post.cs",
+              "RelativeDocumentMoniker": "job portals\\Models\\Employer_Job_Post.cs",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Models\\Employer_Job_Post.cs",
+              "RelativeToolTip": "job portals\\Models\\Employer_Job_Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T12:51:21.59Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Jobseeker.cs",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Services\\Jobseeker.cs",
+              "RelativeDocumentMoniker": "job portals\\Services\\Jobseeker.cs",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Services\\Jobseeker.cs",
+              "RelativeToolTip": "job portals\\Services\\Jobseeker.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwB0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T04:20:20.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Jobseekerdash.css",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\wwwroot\\css\\Jobseekerdash.css",
+              "RelativeDocumentMoniker": "job portals\\wwwroot\\css\\Jobseekerdash.css",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\wwwroot\\css\\Jobseekerdash.css",
+              "RelativeToolTip": "job portals\\wwwroot\\css\\Jobseekerdash.css",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-05-12T04:29:27.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employerdash.css",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\wwwroot\\css\\Employerdash.css",
+              "RelativeDocumentMoniker": "job portals\\wwwroot\\css\\Employerdash.css",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\wwwroot\\css\\Employerdash.css",
+              "RelativeToolTip": "job portals\\wwwroot\\css\\Employerdash.css",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-05-05T10:56:52.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employer.cs",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Services\\Employer.cs",
+              "RelativeDocumentMoniker": "job portals\\Services\\Employer.cs",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Services\\Employer.cs",
+              "RelativeToolTip": "job portals\\Services\\Employer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T10:25:49.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IJobseeker.cs",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Services\\IJobseeker.cs",
+              "RelativeDocumentMoniker": "job portals\\Services\\IJobseeker.cs",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Services\\IJobseeker.cs",
+              "RelativeToolTip": "job portals\\Services\\IJobseeker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T04:20:05.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployerDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Views\\Employer\\EmployerDashboard.cshtml",
+              "RelativeDocumentMoniker": "job portals\\Views\\Employer\\EmployerDashboard.cshtml",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Views\\Employer\\EmployerDashboard.cshtml",
+              "RelativeToolTip": "job portals\\Views\\Employer\\EmployerDashboard.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAGAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-05T10:37:23.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Jobseekerdash.cshtml",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Views\\Jobseeker\\Jobseekerdash.cshtml",
+              "RelativeDocumentMoniker": "job portals\\Views\\Jobseeker\\Jobseekerdash.cshtml",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Views\\Jobseeker\\Jobseekerdash.cshtml",
+              "RelativeToolTip": "job portals\\Views\\Jobseeker\\Jobseekerdash.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-12T04:26:49.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JobseekerController.cs",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Controllers\\JobseekerController.cs",
+              "RelativeDocumentMoniker": "job portals\\Controllers\\JobseekerController.cs",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Controllers\\JobseekerController.cs",
+              "RelativeToolTip": "job portals\\Controllers\\JobseekerController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T04:18:45.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployerController.cs",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Controllers\\EmployerController.cs",
+              "RelativeDocumentMoniker": "job portals\\Controllers\\EmployerController.cs",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Controllers\\EmployerController.cs",
+              "RelativeToolTip": "job portals\\Controllers\\EmployerController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T10:24:32.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Program.cs",
+              "RelativeDocumentMoniker": "job portals\\Program.cs",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Program.cs",
+              "RelativeToolTip": "job portals\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T10:44:46.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IEmployer.cs",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Services\\IEmployer.cs",
+              "RelativeDocumentMoniker": "job portals\\Services\\IEmployer.cs",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Services\\IEmployer.cs",
+              "RelativeToolTip": "job portals\\Services\\IEmployer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T10:25:30.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "job portals\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "job portals\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-12T04:27:23.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "job portals\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "job portals\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-12T04:27:12.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "job portals\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "job portals\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-05T10:50:59.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\appsettings.json",
+              "RelativeDocumentMoniker": "job portals\\appsettings.json",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\appsettings.json",
+              "RelativeToolTip": "job portals\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-05T10:31:54.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "job sewa.png - PNG [1024x1024, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\wwwroot\\images\\job sewa.png",
+              "RelativeDocumentMoniker": "job portals\\wwwroot\\images\\job sewa.png",
+              "ToolTip": "C:\\Users\\susan\\OneDrive\\Desktop\\mvc_projects\\job portals\\job portals\\wwwroot\\images\\job sewa.png - PNG [1024x1024, 24 bit, PNG]",
+              "RelativeToolTip": "job portals\\wwwroot\\images\\job sewa.png - PNG [1024x1024, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-05-05T04:02:32.888Z",
+              "EditorCaption": " - PNG [1024x1024, 24 bit, PNG]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

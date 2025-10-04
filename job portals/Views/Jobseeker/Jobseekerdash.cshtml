@@ -1,0 +1,111 @@
+﻿@{
+	Layout = null;
+}
+<link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+<link href="~/css/jobseekerdash.css" rel="stylesheet" />
+
+
+
+<div class="mainsection">
+
+    <div class="navsection">
+        <button type="button" class="btn btn-warning" onclick="postjob();">Post Job</button>
+    </div>
+    <div id="jobdtlss">
+    </div>
+    <div class="footer">
+    </div>
+</div>
+
+@* modal for apply form *@
+<div class="modal" tabindex="-1" id="Applymodal">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Application form</h5><h6 id="jobid"></h6>
+            </div>
+            <div class="modal-body">
+                <div class="mb-4">
+                    <label for="salary" class="form-label">Full name</label>
+                    <input type="text" class="form-control" id="fullname" placeholder="Enter Fullname">
+                </div>
+                <div class="mb-4">
+                    <label for="salary" class="form-label">Address</label>
+                    <input type="text" class="form-control" id="address" placeholder="Enter Address">
+                </div>
+                <div class="mb-4">
+                    <label for="salary" class="form-label">Email</label>
+                    <input type="text" class="form-control" id="email" placeholder="Enter Email">
+                </div>
+                <div class="mb-4">
+                    <label for="salary" class="form-label">Description</label>
+                    <input type="text" class="form-control" id="description" placeholder="Enter Description">
+                </div>
+                <button type="button" class="btn btn-warning">Apply</button>
+                <button type="button" class="btn btn-secondary" onclick="hideapplymodal();">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script>
+ $(document).ready(function(){
+	 fetchjob();
+ })
+ function postjob(){
+       window.location.href="/Employer/EmployerDashboard";
+
+}
+ function hideapplymodal(){
+       $("#Applymodal").hide();
+}
+ function fetchjob(){
+	 $.ajax({
+		url:'@Url.Action("FetchingJob", "Jobseeker")',
+		dataType:'json',
+		success:function(response){
+		   if(response){
+                 var jobdtls = '';
+                        for (let i = 0; i < response.length; i++) {
+                          jobdtls += `
+                            <div class="job-card">
+                              <p hidden>${response[i].job_Id}</p>
+                              <p>Job Title : ${response[i].job_Title}</p>
+                              <p> Comapany Name : ${response[i].company_Name}</p>
+                              <p>Company Location : ${response[i].location}</p>
+                              <p>Salary : ${response[i].salary_Range}</p>
+                              <p>Job Type : ${response[i].job_Type}</p>
+                              <p>Application Deadline : ${response[i].application_Deadline}</p>
+                              <p>Description : ${response[i].job_Description}</p>
+                              <p>Email : ${response[i].contact_Email}</p>
+                              <button type="button" class="btn btn-success" onclick="applyjob(${response[i].job_Id});" id="applybtn">Apply</button>
+                             
+                            </div>
+                          `;
+                        }
+                       $("#jobdtlss").html(jobdtls);
+		   }
+		   else{
+		     alert("unable to fetch data");
+		   }
+		},
+		error:function(xhr,error,status){
+		 alert("error---");
+		}
+	 })
+ }
+ function applyjob(jobid){
+         $("#jobid").html(jobid);
+         $("#Applymodal").show();
+            
+          
+    }
+ 
+
+</script>

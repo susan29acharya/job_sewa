@@ -1,0 +1,337 @@
+﻿@{
+    Layout = null;
+}
+
+<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="~/css/Employerdash.css" rel="stylesheet">
+
+<div class="mainsection">
+   
+    <div class="navsection">
+        <button type="button" class="btn btn-warning" onclick="jobseeker();">Job Seeker</button>
+    </div>
+    
+    <div class="flexdiv">
+       <div class="leftsection">
+           <h2>Post Job</h2>
+            <div id="DivErrorView" style="display:none;"></div>
+         <div class="formflex">
+             <div class="formleft">
+                    <div class="mb-4">
+                        <label for="jobTitle" class="form-label">Job Title</label>
+                        <input type="text" class="form-control " id="jobTitle" placeholder="Enter job title">
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="companyName" class="form-label">Company Name</label>
+                        <input type="text" class="form-control" id="companyName" placeholder="Enter company name">
+                    </div>
+                    <div class="mb-4">
+                        <label for="jobLocation" class="form-label">Company Location</label>
+                        <input type="text" class="form-control" id="jobLocation" placeholder="Enter Company Location">
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="jobType" class="form-label">Job Type</label>
+                        <select class="form-select" id="jobType">
+                            <option selected>Select job type</option>
+                            <option value="full-time">Full-time</option>
+                            <option value="part-time">Part-time</option>
+                            <option value="freelance">Freelance</option>
+                        </select>
+                    </div>
+
+             </div>
+             <div class="formright">
+                    <div class="mb-4">
+                        <label for="salary" class="form-label">Salary Range</label>
+                        <input type="text" class="form-control" id="salary" placeholder="Enter salary range">
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="deadline" class="form-label">Application Deadline</label>
+                        <input type="date" class="form-control " id="deadline">
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="contactEmail" class="form-label">Contact Email</label>
+                        <input type="email" class="form-control" id="contactEmail" placeholder="Enter email">
+                    </div>
+                    <div class="mb-4">
+                        <label for="jobDescription" class="form-label">Job Description/Skills</label>
+                        <input type="text" class="form-control" id="Description" placeholder="Job Description/Skills">
+                    </div>
+             </div>
+         </div>
+            <button type="submit" class="btn btn-primary w-100" onclick="postjob();" id="postjob">Post Job</button>
+            <button type="submit" class="btn btn-success w-100" onclick="updatedjob();" id="updatebtn">Update</button>
+       </div>
+       <div class="rightsection">
+            <h2>Posted Job</h2>
+            <div id="jobdtlss">
+
+            </div>
+       </div>
+    </div>
+</div>
+
+@* modal for job deletion *@
+<div class="modal" tabindex="-1" id="DeleteModal">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Deletion</h5>
+            </div>
+            <div class="modal-body">
+                <p>Are you sure want to delete this posted job</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" onclick="hidedeletemodal();">Close</button>
+                <button type="button" class="btn btn-danger" onclick="DeletePostedJob();">Delete</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* modal for job updation *@
+<div class="modal" tabindex="-1" id="EditModal">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Updation</h5>
+            </div>
+            <div class="modal-body">
+                <p>Are you sure want to update this posted job</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" onclick="hidedeletemodal();">Close</button>
+                <button type="button" class="btn btn-success" onclick="UpdatePostedJob();">update</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+
+ <script>
+     document.getElementById('updatebtn').style.display = 'none';
+
+     function postjob(){
+        var jobtitle = $("#jobTitle").val();
+        var companyname = $("#companyName").val();
+        var location = $("#jobLocation").val();
+        var jobtype = $("#jobType").val();
+        var salaryrange =$("#salary").val();
+        var appdeadine =$("#deadline").val();
+        var contactemail = $("#contactEmail").val();
+        var jobdesc=$("#Description").val();
+
+        $.ajax({
+            url:'@Url.Action("Employer_Job_Post", "Employer")',
+            type:'POST',
+            datatype:'json',
+            data:{
+                 Job_Title:jobtitle,
+                 Company_Name:companyname,
+                 Location:location,
+                 Job_Type:jobtype,
+                 Salary_Range:salaryrange,
+                 Application_Deadline:appdeadine,
+                 Contact_Email:contactemail,
+                 Job_Description:jobdesc
+            },
+            success:function(response){
+            if(response){
+                alert("job posted successfully");
+
+                $("#jobTitle").val('');
+                $("#companyName").val('');
+                $("#jobLocation").val('');
+                $("#jobType").val('Select job type');
+                $("#salary").val('');
+                $("#deadline").val('');
+                $("#contactEmail").val('');
+                $("#Description").val('');
+                fetchingjob();
+            }
+            else{
+                alert("job posting failed");
+            }
+            },
+            error:function(xhr,error,status){
+                alert("error----")
+            }
+        })
+    }
+     $(document).ready(function(){
+         fetchingjob();
+     })
+     function fetchingjob(){
+         $.ajax({
+             url:'@Url.Action("FetchingJob", "Employer")',
+             datatype:'json',
+             success:function(response){
+                if(response){
+                    var jobdtls = '';
+                     for (let i = 0; i < response.length; i++) {
+                       jobdtls += `
+                         <div class="job-card">
+                           <p hidden>${response[i].job_Id}</p>
+                           <p>Job Title : ${response[i].job_Title}</p>
+                           <p> Comapany Name : ${response[i].company_Name}</p>
+                           <p>Company Location : ${response[i].location}</p>
+                           <p>Salary : ${response[i].salary_Range}</p>
+                           <p>Job Type : ${response[i].job_Type}</p>
+                           <p>Application Deadline : ${response[i].application_Deadline}</p>
+                           <p>Description : ${response[i].job_Description}</p>
+                           <p>Email : ${response[i].contact_Email}</p>
+                           <button type="button" class="btn btn-success" onclick="UpdateModal(${response[i].job_Id});">Update</button>
+                           <button type="button" class="btn btn-danger" onclick="DeleteModal(${response[i].job_Id});">Delete</button>
+                         </div>
+                       `;
+                     }
+                    $("#jobdtlss").html(jobdtls);
+                }
+             },
+             error:function(xhr,error,status){
+              alert("error---")
+             }
+         })
+     }
+     var PostedJobId;
+     function DeleteModal(PostedJob_Id){
+         $("#DeleteModal").show();
+         PostedJobId=PostedJob_Id;
+     }
+     function UpdateModal(UpdateJob_Id){
+         $("#EditModal").show();
+         PostedJobId=UpdateJob_Id;
+     }
+     function hidedeletemodal(){
+         $("#DeleteModal").hide();
+         $("#EditModal").hide();
+     }
+     function DeletePostedJob(){
+         var jobid = PostedJobId;
+         $.ajax({
+             url:'@Url.Action("Delete_Posted_Job", "Employer")',
+             dataType:'json',
+             data:{
+                 Job_Id:jobid
+             },
+             success:function(response){
+                 if(response){
+                     $("#DeleteModal").hide();
+                      fetchingjob();
+                 }
+                 else{
+                     alert("Unable to Delete Job")
+                 }
+             },
+             error:function(xhr,error,status){
+                alert("error---");
+             }
+         })
+     }
+     function UpdatePostedJob(){
+         $.ajax({
+             url:'@Url.Action("FetchingjobById", "Employer")',
+             dataType:'json',
+             data:{
+                 jobid:PostedJobId
+             },
+             success:function(response){
+                debugger
+                if(response){
+                    for(var i=0;i< response.length;i++){
+
+                        var jobtitle= response[0].job_Title;
+                        var companyname= response[0].company_Name;
+                        var joblocation= response[0].location;
+                        var jobtype= response[0].job_Type;
+                        var salary= response[0].salary_Range;
+                        var deadline= response[0].application_Deadline;
+                        var contactemail= response[0].contact_Email;
+                        var description= response[0].job_Description;
+                    }
+
+                        $("#jobTitle").val(jobtitle);
+                        $("#companyName").val(companyname);
+                        $("#jobLocation").val(joblocation);
+                        $("#jobType").val(jobtype);
+                        $("#salary").val(salary);
+                        $("#deadline").val(deadline);
+                        $("#contactEmail").val(contactemail);
+                        $("#Description").val(description);
+
+                        $("#EditModal").hide();
+                        document.getElementById('postjob').style.display = 'none';
+                        document.getElementById('updatebtn').style.display = 'block';
+                }
+                else{
+                    alert("unable to fetch data by id");
+                }
+             },
+             error:function(xhr,error,status){
+                alert("error--")
+             }
+         })
+     }
+     function updatedjob(){
+        var jobid = PostedJobId;
+        var jobtitle = $("#jobTitle").val();
+        var companyname = $("#companyName").val();
+        var location = $("#jobLocation").val();
+        var jobtype = $("#jobType").val();
+        var salaryrange =$("#salary").val();
+        var appdeadine =$("#deadline").val();
+        var contactemail = $("#contactEmail").val();
+        var jobdesc=$("#Description").val();
+
+         $.ajax({
+            url:'@Url.Action("Updatedjob", "Employer")',
+            type:'POST',
+            datatype:'json',
+            data:{
+                 Job_Id:jobid,
+                 Job_Title:jobtitle,
+                 Company_Name:companyname,
+                 Location:location,
+                 Job_Type:jobtype,
+                 Salary_Range:salaryrange,
+                 Application_Deadline:appdeadine,
+                 Contact_Email:contactemail,
+                 Job_Description:jobdesc
+            },
+            success:function(response){
+            if(response){
+                alert("job updated successfully");
+
+                $("#jobTitle").val('');
+                $("#companyName").val('');
+                $("#jobLocation").val('');
+                $("#jobType").val('Select job type');
+                $("#salary").val('');
+                $("#deadline").val('');
+                $("#contactEmail").val('');
+                $("#Description").val('');
+                fetchingjob();
+                document.getElementById('postjob').style.display = 'block';
+                document.getElementById('updatebtn').style.display = 'none';
+            }
+            else{
+                alert("job posting failed");
+            }
+            },
+            error:function(xhr,error,status){
+                alert("error----")
+            }
+        })
+     }
+     function jobseeker(){
+         window.location.href="/Jobseeker/Jobseekerdash";
+     }
+
+ </script>

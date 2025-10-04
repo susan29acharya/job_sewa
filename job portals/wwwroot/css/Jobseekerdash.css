@@ -1,0 +1,56 @@
+﻿* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.mainsection {
+    height: 47vw;
+    width: 98%;
+    margin-left: 1%;
+    margin-top: 1%;
+    border-radius: 1vw;
+    padding: 0.7vw;
+}
+
+.navsection {
+    height: 4vw;
+    width: 100%;
+    border: 1px solid blue;
+    border-radius: 1vw;
+    padding:5px;
+}
+#jobdtlss
+{
+    height:36vw;
+    width:85%;
+    margin-left:15%;
+    overflow-y:auto;
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    padding:5px;
+    margin-top:1vw;
+    margin-bottom:1vw;
+    
+}
+.job-card {
+    height:auto;
+    width: 48%;
+    border-radius: 7px;
+    padding: 10px;
+    margin-bottom: 1.5%;
+    box-shadow: 1px 1px 2px grey;
+    background-color: #F2F3F4;
+}
+#applybtn{
+    width:100%;
+}
+.footer{
+    height:4.4vw;
+    width:100%;
+    border:1px solid red;
+}
+#Applymodal {
+    background-color: rgba(0, 0, 0, 0.7);
+}
